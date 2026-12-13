@@ -1,0 +1,362 @@
+[
+ {
+  "_id": "prod_1",
+  "nombre": "Audífonos Bluetooth",
+  "categoria": "Electrónica",
+  "precio": 42770
+ },
+ {
+  "_id": "prod_2",
+  "nombre": "Parlante portátil",
+  "categoria": "Electrónica",
+  "precio": 161600
+ },
+ {
+  "_id": "prod_3",
+  "nombre": "Mouse inalámbrico",
+  "categoria": "Electrónica",
+  "precio": 95160
+ },
+ {
+  "_id": "prod_4",
+  "nombre": "Teclado mecánico",
+  "categoria": "Electrónica",
+  "precio": 95440
+ },
+ {
+  "_id": "prod_5",
+  "nombre": "Cargador rápido",
+  "categoria": "Electrónica",
+  "precio": 166690
+ },
+ {
+  "_id": "prod_6",
+  "nombre": "Smartwatch",
+  "categoria": "Electrónica",
+  "precio": 89690
+ },
+ {
+  "_id": "prod_7",
+  "nombre": "Webcam HD",
+  "categoria": "Electrónica",
+  "precio": 66380
+ },
+ {
+  "_id": "prod_8",
+  "nombre": "Power bank",
+  "categoria": "Electrónica",
+  "precio": 107560
+ },
+ {
+  "_id": "prod_9",
+  "nombre": "Cable USB-C",
+  "categoria": "Electrónica",
+  "precio": 59590
+ },
+ {
+  "_id": "prod_10",
+  "nombre": "Tablet 10 pulgadas",
+  "categoria": "Electrónica",
+  "precio": 110830
+ },
+ {
+  "_id": "prod_11",
+  "nombre": "Monitor 24 pulgadas",
+  "categoria": "Electrónica",
+  "precio": 105870
+ },
+ {
+  "_id": "prod_12",
+  "nombre": "Disco SSD 1TB",
+  "categoria": "Electrónica",
+  "precio": 158380
+ },
+ {
+  "_id": "prod_13",
+  "nombre": "Set de sartenes",
+  "categoria": "Hogar",
+  "precio": 66720
+ },
+ {
+  "_id": "prod_14",
+  "nombre": "Hervidor eléctrico",
+  "categoria": "Hogar",
+  "precio": 55350
+ },
+ {
+  "_id": "prod_15",
+  "nombre": "Lámpara LED",
+  "categoria": "Hogar",
+  "precio": 36610
+ },
+ {
+  "_id": "prod_16",
+  "nombre": "Cafetera",
+  "categoria": "Hogar",
+  "precio": 79370
+ },
+ {
+  "_id": "prod_17",
+  "nombre": "Juego de toallas",
+  "categoria": "Hogar",
+  "precio": 29210
+ },
+ {
+  "_id": "prod_18",
+  "nombre": "Organizador de cocina",
+  "categoria": "Hogar",
+  "precio": 9160
+ },
+ {
+  "_id": "prod_19",
+  "nombre": "Aspiradora de mano",
+  "categoria": "Hogar",
+  "precio": 24800
+ },
+ {
+  "_id": "prod_20",
+  "nombre": "Set de cuchillos",
+  "categoria": "Hogar",
+  "precio": 41920
+ },
+ {
+  "_id": "prod_21",
+  "nombre": "Cojín decorativo",
+  "categoria": "Hogar",
+  "precio": 16730
+ },
+ {
+  "_id": "prod_22",
+  "nombre": "Termo acero",
+  "categoria": "Hogar",
+  "precio": 54200
+ },
+ {
+  "_id": "prod_23",
+  "nombre": "Plancha a vapor",
+  "categoria": "Hogar",
+  "precio": 39410
+ },
+ {
+  "_id": "prod_24",
+  "nombre": "Batidora",
+  "categoria": "Hogar",
+  "precio": 56540
+ },
+ {
+  "_id": "prod_25",
+  "nombre": "Mancuernas 5 kg",
+  "categoria": "Deportes",
+  "precio": 152530
+ },
+ {
+  "_id": "prod_26",
+  "nombre": "Mat de yoga",
+  "categoria": "Deportes",
+  "precio": 203480
+ },
+ {
+  "_id": "prod_27",
+  "nombre": "Botella deportiva",
+  "categoria": "Deportes",
+  "precio": 42780
+ },
+ {
+  "_id": "prod_28",
+  "nombre": "Cuerda para saltar",
+  "categoria": "Deportes",
+  "precio": 158740
+ },
+ {
+  "_id": "prod_29",
+  "nombre": "Bandas elásticas",
+  "categoria": "Deportes",
+  "precio": 13560
+ },
+ {
+  "_id": "prod_30",
+  "nombre": "Zapatillas running",
+  "categoria": "Deportes",
+  "precio": 21800
+ },
+ {
+  "_id": "prod_31",
+  "nombre": "Polera técnica",
+  "categoria": "Deportes",
+  "precio": 16850
+ },
+ {
+  "_id": "prod_32",
+  "nombre": "Balón de fútbol",
+  "categoria": "Deportes",
+  "precio": 148680
+ },
+ {
+  "_id": "prod_33",
+  "nombre": "Guantes de gimnasio",
+  "categoria": "Deportes",
+  "precio": 52550
+ },
+ {
+  "_id": "prod_34",
+  "nombre": "Rodillera",
+  "categoria": "Deportes",
+  "precio": 8770
+ },
+ {
+  "_id": "prod_35",
+  "nombre": "Bolso deportivo",
+  "categoria": "Deportes",
+  "precio": 117190
+ },
+ {
+  "_id": "prod_36",
+  "nombre": "Bicicleta estática",
+  "categoria": "Deportes",
+  "precio": 103470
+ },
+ {
+  "_id": "prod_37",
+  "nombre": "Chaqueta impermeable",
+  "categoria": "Moda",
+  "precio": 12020
+ },
+ {
+  "_id": "prod_38",
+  "nombre": "Jeans clásico",
+  "categoria": "Moda",
+  "precio": 48870
+ },
+ {
+  "_id": "prod_39",
+  "nombre": "Polerón con capucha",
+  "categoria": "Moda",
+  "precio": 61070
+ },
+ {
+  "_id": "prod_40",
+  "nombre": "Zapatillas urbanas",
+  "categoria": "Moda",
+  "precio": 51320
+ },
+ {
+  "_id": "prod_41",
+  "nombre": "Mochila",
+  "categoria": "Moda",
+  "precio": 28650
+ },
+ {
+  "_id": "prod_42",
+  "nombre": "Gorro de lana",
+  "categoria": "Moda",
+  "precio": 11360
+ },
+ {
+  "_id": "prod_43",
+  "nombre": "Bufanda",
+  "categoria": "Moda",
+  "precio": 60390
+ },
+ {
+  "_id": "prod_44",
+  "nombre": "Lentes de sol",
+  "categoria": "Moda",
+  "precio": 37050
+ },
+ {
+  "_id": "prod_45",
+  "nombre": "Cinturón de cuero",
+  "categoria": "Moda",
+  "precio": 19910
+ },
+ {
+  "_id": "prod_46",
+  "nombre": "Billetera",
+  "categoria": "Moda",
+  "precio": 22710
+ },
+ {
+  "_id": "prod_47",
+  "nombre": "Vestido casual",
+  "categoria": "Moda",
+  "precio": 48530
+ },
+ {
+  "_id": "prod_48",
+  "nombre": "Camisa de lino",
+  "categoria": "Moda",
+  "precio": 58790
+ },
+ {
+  "_id": "prod_49",
+  "nombre": "Novela policial",
+  "categoria": "Libros",
+  "precio": 25480
+ },
+ {
+  "_id": "prod_50",
+  "nombre": "Libro de cocina",
+  "categoria": "Libros",
+  "precio": 26280
+ },
+ {
+  "_id": "prod_51",
+  "nombre": "Guía de Python",
+  "categoria": "Libros",
+  "precio": 16420
+ },
+ {
+  "_id": "prod_52",
+  "nombre": "Cómic",
+  "categoria": "Libros",
+  "precio": 15550
+ },
+ {
+  "_id": "prod_53",
+  "nombre": "Libro infantil",
+  "categoria": "Libros",
+  "precio": 10640
+ },
+ {
+  "_id": "prod_54",
+  "nombre": "Biografía",
+  "categoria": "Libros",
+  "precio": 26460
+ },
+ {
+  "_id": "prod_55",
+  "nombre": "Libro de autoayuda",
+  "categoria": "Libros",
+  "precio": 12460
+ },
+ {
+  "_id": "prod_56",
+  "nombre": "Atlas de Chile",
+  "categoria": "Libros",
+  "precio": 24690
+ },
+ {
+  "_id": "prod_57",
+  "nombre": "Poemario",
+  "categoria": "Libros",
+  "precio": 9800
+ },
+ {
+  "_id": "prod_58",
+  "nombre": "Ensayo de historia",
+  "categoria": "Libros",
+  "precio": 9610
+ },
+ {
+  "_id": "prod_59",
+  "nombre": "Manual de fotografía",
+  "categoria": "Libros",
+  "precio": 29320
+ },
+ {
+  "_id": "prod_60",
+  "nombre": "Libro de cuentos",
+  "categoria": "Libros",
+  "precio": 10700
+ }
+]

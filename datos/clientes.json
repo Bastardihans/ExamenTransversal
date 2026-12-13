@@ -1,0 +1,1402 @@
+[
+ {
+  "_id": "cli_1",
+  "nombre": "Sebastián Rojas",
+  "email": "sebastian.rojas1@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-03-17T08:23:24"
+ },
+ {
+  "_id": "cli_2",
+  "nombre": "Constanza Silva",
+  "email": "constanza.silva2@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-01-04T20:13:24"
+ },
+ {
+  "_id": "cli_3",
+  "nombre": "Benjamín Fuentes",
+  "email": "benjamin.fuentes3@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-09-03T20:57:12"
+ },
+ {
+  "_id": "cli_4",
+  "nombre": "Amanda Contreras",
+  "email": "amanda.contreras4@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-11-13T22:29:22"
+ },
+ {
+  "_id": "cli_5",
+  "nombre": "Javiera González",
+  "email": "javiera.gonzalez5@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-04-04T11:38:02"
+ },
+ {
+  "_id": "cli_6",
+  "nombre": "Benjamín Pérez",
+  "email": "benjamin.perez6@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-10-15T20:17:28"
+ },
+ {
+  "_id": "cli_7",
+  "nombre": "Constanza Soto",
+  "email": "constanza.soto7@correo-ejemplo.com",
+  "region": "Araucanía",
+  "fecha_registro": "2023-08-18T20:51:29"
+ },
+ {
+  "_id": "cli_8",
+  "nombre": "Catalina Rojas",
+  "email": "catalina.rojas8@correo-ejemplo.com",
+  "region": "Maule ",
+  "fecha_registro": "2024-11-19T08:48:21"
+ },
+ {
+  "_id": "cli_9",
+  "nombre": "Nicolás Silva",
+  "email": "nicolas.silva9@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-10-10T10:54:17"
+ },
+ {
+  "_id": "cli_10",
+  "nombre": "Martina Sepúlveda",
+  "email": "martina.sepulveda10@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-11-27T12:34:17"
+ },
+ {
+  "_id": "cli_11",
+  "nombre": "Constanza Pérez",
+  "email": "constanza.perez11@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-05-18T20:37:34"
+ },
+ {
+  "_id": "cli_12",
+  "nombre": "Sebastián Espinoza",
+  "email": "sebastian.espinoza12@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-03-17T11:19:37"
+ },
+ {
+  "_id": "cli_13",
+  "nombre": "Valentina Araya",
+  "email": "valentina.araya13@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2024-01-07T11:13:13"
+ },
+ {
+  "_id": "cli_14",
+  "nombre": "Isidora Hernández",
+  "email": "isidora.hernandez14@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2025-02-09T16:00:06"
+ },
+ {
+  "_id": "cli_15",
+  "nombre": "Constanza Fuentes",
+  "email": "constanza.fuentes15@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-03-28T18:15:46"
+ },
+ {
+  "_id": "cli_16",
+  "nombre": "Martina Martínez",
+  "email": "martina.martinez16@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2025-06-21T13:47:23"
+ },
+ {
+  "_id": "cli_17",
+  "nombre": "Isidora López",
+  "email": "isidora.lopez17@correo-ejemplo.com",
+  "region": "Los Lagos",
+  "fecha_registro": "2023-08-26T10:04:59"
+ },
+ {
+  "_id": "cli_18",
+  "nombre": "Javiera Pérez",
+  "email": "javiera.perez18@correo-ejemplo.com",
+  "region": " Metropolitana",
+  "fecha_registro": "2024-12-26T21:43:41"
+ },
+ {
+  "_id": "cli_19",
+  "nombre": "Constanza Flores",
+  "email": "constanza.flores19@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-03-24T19:57:33"
+ },
+ {
+  "_id": "cli_20",
+  "nombre": "Joaquín Rodríguez",
+  "email": "joaquin.rodriguez20@correo-ejemplo.com",
+  "region": "VALPARAÍSO",
+  "fecha_registro": "2023-02-05T12:46:32"
+ },
+ {
+  "_id": "cli_21",
+  "nombre": "Fernanda Valenzuela",
+  "email": "fernanda.valenzuela21@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2024-06-11T09:49:40"
+ },
+ {
+  "_id": "cli_22",
+  "nombre": "Tomás Valenzuela",
+  "email": "tomas.valenzuela22@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-03-08T19:09:31"
+ },
+ {
+  "_id": "cli_23",
+  "nombre": "Camila Soto",
+  "email": "camila.soto23@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2024-02-06T12:22:53"
+ },
+ {
+  "_id": "cli_24",
+  "nombre": "Nicolás Muñoz",
+  "email": "nicolas.muñoz24@correo-ejemplo.com",
+  "region": "COQUIMBO",
+  "fecha_registro": "2023-10-04T20:43:37"
+ },
+ {
+  "_id": "cli_25",
+  "nombre": "Nicolás Morales",
+  "email": "nicolas.morales25@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2023-05-20T12:12:40"
+ },
+ {
+  "_id": "cli_26",
+  "nombre": "Matías López",
+  "email": "matias.lopez26@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-05-18T12:42:20"
+ },
+ {
+  "_id": "cli_27",
+  "nombre": "Florencia Martínez",
+  "email": "florencia.martinez27@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2025-06-02T13:01:48"
+ },
+ {
+  "_id": "cli_28",
+  "nombre": "Fernanda Flores",
+  "email": "fernanda.flores28@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-06-04T21:42:52"
+ },
+ {
+  "_id": "cli_29",
+  "nombre": "Catalina López",
+  "email": "catalina.lopez29@correo-ejemplo.com",
+  "region": "Los Lagos",
+  "fecha_registro": "2024-02-28T20:18:05"
+ },
+ {
+  "_id": "cli_30",
+  "nombre": "Benjamín Araya",
+  "email": "benjamin.araya30@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2024-02-09T09:21:45"
+ },
+ {
+  "_id": "cli_31",
+  "nombre": "Joaquín Araya",
+  "email": "joaquin.araya31@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-05-23T15:58:19"
+ },
+ {
+  "_id": "cli_32",
+  "nombre": "Benjamín Rodríguez",
+  "email": "benjamin.rodriguez32@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-08-01T19:39:48"
+ },
+ {
+  "_id": "cli_33",
+  "nombre": "Camila Martínez",
+  "email": "camila.martinez33@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-12-10T12:42:27"
+ },
+ {
+  "_id": "cli_34",
+  "nombre": "Matías Soto",
+  "email": "matias.soto34@correo-ejemplo.com",
+  "region": "COQUIMBO",
+  "fecha_registro": "2024-09-11T17:22:41"
+ },
+ {
+  "_id": "cli_35",
+  "nombre": "Isidora Pérez",
+  "email": "isidora.perez35@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-03-01T18:31:56"
+ },
+ {
+  "_id": "cli_36",
+  "nombre": "Lucas Torres",
+  "email": "lucas.torres36@correo-ejemplo.com",
+  "region": "Los Lagos ",
+  "fecha_registro": "2023-10-26T09:26:46"
+ },
+ {
+  "_id": "cli_37",
+  "nombre": "Antonella Pérez",
+  "email": "antonella.perez37@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-05-08T08:26:52"
+ },
+ {
+  "_id": "cli_38",
+  "nombre": "Javiera Flores",
+  "email": "javiera.flores38@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-12-07T11:02:32"
+ },
+ {
+  "_id": "cli_39",
+  "nombre": "Benjamín Morales",
+  "email": "benjamin.morales39@correo-ejemplo.com",
+  "region": "COQUIMBO",
+  "fecha_registro": "2023-01-02T22:19:08"
+ },
+ {
+  "_id": "cli_40",
+  "nombre": "Valentina Contreras",
+  "email": "valentina.contreras40@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-05-27T20:40:00"
+ },
+ {
+  "_id": "cli_41",
+  "nombre": "Isidora Rojas",
+  "email": "isidora.rojas41@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2024-03-07T10:31:48"
+ },
+ {
+  "_id": "cli_42",
+  "nombre": "Nicolás Espinoza",
+  "email": "nicolas.espinoza42@correo-ejemplo.com",
+  "region": "Los Lagos",
+  "fecha_registro": "2023-01-07T20:42:35"
+ },
+ {
+  "_id": "cli_43",
+  "nombre": "Isidora Díaz",
+  "email": "isidora.diaz43@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-11-12T10:20:36"
+ },
+ {
+  "_id": "cli_44",
+  "nombre": "Josefa Fuentes",
+  "email": "josefa.fuentes44@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-09-07T17:14:19"
+ },
+ {
+  "_id": "cli_45",
+  "nombre": "Sebastián Contreras",
+  "email": "sebastian.contreras45@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-06-06T17:29:23"
+ },
+ {
+  "_id": "cli_46",
+  "nombre": "Diego Muñoz",
+  "email": "diego.muñoz46@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-02-21T11:48:03"
+ },
+ {
+  "_id": "cli_47",
+  "nombre": "Camila Pérez",
+  "email": "camila.perez47@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-08-17T14:29:39"
+ },
+ {
+  "_id": "cli_48",
+  "nombre": "Camila Díaz",
+  "email": "camila.diaz48@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-04-05T21:07:22"
+ },
+ {
+  "_id": "cli_49",
+  "nombre": "Agustín Díaz",
+  "email": "agustin.diaz49@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-02-19T08:41:00"
+ },
+ {
+  "_id": "cli_50",
+  "nombre": "Antonella Rojas",
+  "email": "antonella.rojas50@correo-ejemplo.com",
+  "region": "Araucanía",
+  "fecha_registro": "2024-11-24T22:48:42"
+ },
+ {
+  "_id": "cli_51",
+  "nombre": "Vicente Morales",
+  "email": "vicente.morales51@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-09-03T19:36:13"
+ },
+ {
+  "_id": "cli_52",
+  "nombre": "Martina Pérez",
+  "email": "martina.perez52@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2024-11-21T18:58:21"
+ },
+ {
+  "_id": "cli_53",
+  "nombre": "Sebastián Martínez",
+  "email": "sebastian.martinez53@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-01-15T19:11:37"
+ },
+ {
+  "_id": "cli_54",
+  "nombre": "Matías Araya",
+  "email": "matias.araya54@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-01-05T19:58:13"
+ },
+ {
+  "_id": "cli_55",
+  "nombre": "Martina Soto",
+  "email": "martina.soto55@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2024-03-13T15:07:18"
+ },
+ {
+  "_id": "cli_56",
+  "nombre": "Agustín Contreras",
+  "email": "agustin.contreras56@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-01-14T08:57:45"
+ },
+ {
+  "_id": "cli_57",
+  "nombre": "Isidora Sepúlveda",
+  "email": "isidora.sepulveda57@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-08-19T14:30:32"
+ },
+ {
+  "_id": "cli_58",
+  "nombre": "Vicente Soto",
+  "email": "vicente.soto58@correo-ejemplo.com",
+  "region": "Los Lagos",
+  "fecha_registro": "2023-11-20T16:36:05"
+ },
+ {
+  "_id": "cli_59",
+  "nombre": "Joaquín Sepúlveda",
+  "email": "joaquin.sepulveda59@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-09-22T11:56:10"
+ },
+ {
+  "_id": "cli_60",
+  "nombre": "Fernanda Silva",
+  "email": "fernanda.silva60@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-05-02T21:17:58"
+ },
+ {
+  "_id": "cli_61",
+  "nombre": "Antonella Muñoz",
+  "email": "antonella.muñoz61@correo-ejemplo.com",
+  "region": "Araucanía",
+  "fecha_registro": "2023-07-05T08:19:06"
+ },
+ {
+  "_id": "cli_62",
+  "nombre": "Antonella Sepúlveda",
+  "email": "antonella.sepulveda62@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2025-03-15T09:49:41"
+ },
+ {
+  "_id": "cli_63",
+  "nombre": "Lucas Araya",
+  "email": "lucas.araya63@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2024-07-03T10:27:43"
+ },
+ {
+  "_id": "cli_64",
+  "nombre": "Martina Araya",
+  "email": "martina.araya64@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2025-06-10T14:35:37"
+ },
+ {
+  "_id": "cli_65",
+  "nombre": "Joaquín Soto",
+  "email": "joaquin.soto65@correo-ejemplo.com",
+  "region": "metropolitana",
+  "fecha_registro": "2024-06-22T22:00:32"
+ },
+ {
+  "_id": "cli_66",
+  "nombre": "Catalina Díaz",
+  "email": "catalina.diaz66@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2024-11-02T14:45:20"
+ },
+ {
+  "_id": "cli_67",
+  "nombre": "Nicolás López",
+  "email": "nicolas.lopez67@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-11-15T15:59:32"
+ },
+ {
+  "_id": "cli_68",
+  "nombre": "Florencia Muñoz",
+  "email": "florencia.muñoz68@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-01-02T15:53:47"
+ },
+ {
+  "_id": "cli_69",
+  "nombre": "Felipe Espinoza",
+  "email": "felipe.espinoza69@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-02-03T16:16:21"
+ },
+ {
+  "_id": "cli_70",
+  "nombre": "Matías Rodríguez",
+  "email": "matias.rodriguez70@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2024-11-05T14:15:08"
+ },
+ {
+  "_id": "cli_71",
+  "nombre": "Catalina Martínez",
+  "email": "catalina.martinez71@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2024-09-15T09:25:47"
+ },
+ {
+  "_id": "cli_72",
+  "nombre": "Joaquín Espinoza",
+  "email": "joaquin.espinoza72@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-09-08T20:35:32"
+ },
+ {
+  "_id": "cli_73",
+  "nombre": "Tomás López",
+  "email": "tomas.lopez73@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-08-22T22:34:42"
+ },
+ {
+  "_id": "cli_74",
+  "nombre": "Felipe Soto",
+  "email": "felipe.soto74@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-02-20T14:26:00"
+ },
+ {
+  "_id": "cli_75",
+  "nombre": "Agustín Muñoz",
+  "email": "agustin.muñoz75@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-06-11T08:11:58"
+ },
+ {
+  "_id": "cli_76",
+  "nombre": "Constanza Sepúlveda",
+  "email": "constanza.sepulveda76@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2025-05-10T13:30:50"
+ },
+ {
+  "_id": "cli_77",
+  "nombre": "Vicente Valenzuela",
+  "email": "vicente.valenzuela77@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-01-18T12:24:38"
+ },
+ {
+  "_id": "cli_78",
+  "nombre": "Felipe Morales",
+  "email": "felipe.morales78@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2023-07-06T14:19:15"
+ },
+ {
+  "_id": "cli_79",
+  "nombre": "Lucas Morales",
+  "email": "lucas.morales79@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-06-03T15:51:22"
+ },
+ {
+  "_id": "cli_80",
+  "nombre": "Agustín Pérez",
+  "email": "agustin.perez80@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-02-08T18:26:38"
+ },
+ {
+  "_id": "cli_81",
+  "nombre": "Florencia Flores",
+  "email": "florencia.flores81@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2025-02-17T09:03:07"
+ },
+ {
+  "_id": "cli_82",
+  "nombre": "Valentina Díaz",
+  "email": "valentina.diaz82@correo-ejemplo.com",
+  "region": "Metropolitana ",
+  "fecha_registro": "2023-10-07T14:57:28"
+ },
+ {
+  "_id": "cli_83",
+  "nombre": "Agustín Fuentes",
+  "email": "agustin.fuentes83@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-09-16T20:22:21"
+ },
+ {
+  "_id": "cli_84",
+  "nombre": "Valentina Fuentes",
+  "email": "valentina.fuentes84@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2025-03-05T22:51:38"
+ },
+ {
+  "_id": "cli_85",
+  "nombre": "Cristóbal Morales",
+  "email": "cristobal.morales85@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-10-09T13:07:16"
+ },
+ {
+  "_id": "cli_86",
+  "nombre": "Isidora Valenzuela",
+  "email": "isidora.valenzuela86@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2025-04-08T16:03:06"
+ },
+ {
+  "_id": "cli_87",
+  "nombre": "Agustín Flores",
+  "email": "agustin.flores87@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2024-12-25T13:08:38"
+ },
+ {
+  "_id": "cli_88",
+  "nombre": "Cristóbal López",
+  "email": "cristobal.lopez88@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-01-16T16:34:39"
+ },
+ {
+  "_id": "cli_89",
+  "nombre": "Sofía Pérez",
+  "email": "sofia.perez89@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-11-09T14:19:55"
+ },
+ {
+  "_id": "cli_90",
+  "nombre": "Sebastián Silva",
+  "email": "sebastian.silva90@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-11-28T15:48:58"
+ },
+ {
+  "_id": "cli_91",
+  "nombre": "Diego Torres",
+  "email": "diego.torres91@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2025-01-01T11:05:29"
+ },
+ {
+  "_id": "cli_92",
+  "nombre": "Constanza Díaz",
+  "email": "constanza.diaz92@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2023-01-12T14:46:45"
+ },
+ {
+  "_id": "cli_93",
+  "nombre": "Vicente González",
+  "email": "vicente.gonzalez93@correo-ejemplo.com",
+  "region": "Araucanía",
+  "fecha_registro": "2023-09-01T15:57:02"
+ },
+ {
+  "_id": "cli_94",
+  "nombre": "Fernanda Rojas",
+  "email": "fernanda.rojas94@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2023-01-07T21:31:47"
+ },
+ {
+  "_id": "cli_95",
+  "nombre": "Catalina Torres",
+  "email": "catalina.torres95@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-02-03T11:48:02"
+ },
+ {
+  "_id": "cli_96",
+  "nombre": "Antonella Contreras",
+  "email": "antonella.contreras96@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2025-06-01T14:04:25"
+ },
+ {
+  "_id": "cli_97",
+  "nombre": "Matías Sepúlveda",
+  "email": "matias.sepulveda97@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-03-06T20:05:24"
+ },
+ {
+  "_id": "cli_98",
+  "nombre": "Benjamín Martínez",
+  "email": "benjamin.martinez98@correo-ejemplo.com",
+  "region": "Araucanía",
+  "fecha_registro": "2024-02-07T11:38:27"
+ },
+ {
+  "_id": "cli_99",
+  "nombre": "Florencia López",
+  "email": "florencia.lopez99@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2023-11-18T19:18:39"
+ },
+ {
+  "_id": "cli_100",
+  "nombre": "Nicolás Sepúlveda",
+  "email": "nicolas.sepulveda100@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-04-09T10:10:40"
+ },
+ {
+  "_id": "cli_101",
+  "nombre": "Lucas Hernández",
+  "email": "lucas.hernandez101@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-03-21T15:46:41"
+ },
+ {
+  "_id": "cli_102",
+  "nombre": "Camila Sepúlveda",
+  "email": "camila.sepulveda102@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2025-01-10T09:10:35"
+ },
+ {
+  "_id": "cli_103",
+  "nombre": "Tomás Rojas",
+  "email": "tomas.rojas103@correo-ejemplo.com",
+  "region": "Los Lagos",
+  "fecha_registro": "2025-05-23T21:21:02"
+ },
+ {
+  "_id": "cli_104",
+  "nombre": "Nicolás Soto",
+  "email": "nicolas.soto104@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2024-07-13T10:31:20"
+ },
+ {
+  "_id": "cli_105",
+  "nombre": "Cristóbal Contreras",
+  "email": "cristobal.contreras105@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2024-04-03T21:10:01"
+ },
+ {
+  "_id": "cli_106",
+  "nombre": "Cristóbal Valenzuela",
+  "email": "cristobal.valenzuela106@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-12-06T08:00:40"
+ },
+ {
+  "_id": "cli_107",
+  "nombre": "Benjamín Espinoza",
+  "email": "benjamin.espinoza107@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-05-17T21:07:12"
+ },
+ {
+  "_id": "cli_108",
+  "nombre": "Valentina Valenzuela",
+  "email": "valentina.valenzuela108@correo-ejemplo.com",
+  "region": "coquimbo",
+  "fecha_registro": "2023-08-05T16:08:33"
+ },
+ {
+  "_id": "cli_109",
+  "nombre": "Florencia Fuentes",
+  "email": "florencia.fuentes109@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-03-07T20:07:51"
+ },
+ {
+  "_id": "cli_110",
+  "nombre": "Antonella Torres",
+  "email": "antonella.torres110@correo-ejemplo.com",
+  "region": "Los Lagos",
+  "fecha_registro": "2023-01-10T12:04:21"
+ },
+ {
+  "_id": "cli_111",
+  "nombre": "Sebastián Fuentes",
+  "email": "sebastian.fuentes111@correo-ejemplo.com",
+  "region": "Los Lagos",
+  "fecha_registro": "2025-03-25T22:51:38"
+ },
+ {
+  "_id": "cli_112",
+  "nombre": "Sofía Contreras",
+  "email": "sofia.contreras112@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2024-06-05T22:09:28"
+ },
+ {
+  "_id": "cli_113",
+  "nombre": "Sofía Rodríguez",
+  "email": "sofia.rodriguez113@correo-ejemplo.com",
+  "region": "Los Lagos",
+  "fecha_registro": "2024-06-11T12:49:00"
+ },
+ {
+  "_id": "cli_114",
+  "nombre": "Tomás Martínez",
+  "email": "tomas.martinez114@correo-ejemplo.com",
+  "region": " Metropolitana",
+  "fecha_registro": "2023-07-19T12:51:07"
+ },
+ {
+  "_id": "cli_115",
+  "nombre": "Joaquín Muñoz",
+  "email": "joaquin.muñoz115@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-12-27T22:15:31"
+ },
+ {
+  "_id": "cli_116",
+  "nombre": "Valentina Morales",
+  "email": "valentina.morales116@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-06-03T19:41:40"
+ },
+ {
+  "_id": "cli_117",
+  "nombre": "Felipe González",
+  "email": "felipe.gonzalez117@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2023-05-04T14:39:57"
+ },
+ {
+  "_id": "cli_118",
+  "nombre": "Agustín González",
+  "email": "agustin.gonzalez118@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2025-02-11T17:48:02"
+ },
+ {
+  "_id": "cli_119",
+  "nombre": "Camila Espinoza",
+  "email": "camila.espinoza119@correo-ejemplo.com",
+  "region": "Araucanía",
+  "fecha_registro": "2024-01-26T22:49:54"
+ },
+ {
+  "_id": "cli_120",
+  "nombre": "Josefa Muñoz",
+  "email": "josefa.muñoz120@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-04-24T13:14:36"
+ },
+ {
+  "_id": "cli_121",
+  "nombre": "Valentina Espinoza",
+  "email": "valentina.espinoza121@correo-ejemplo.com",
+  "region": "Araucanía",
+  "fecha_registro": "2023-07-21T19:37:54"
+ },
+ {
+  "_id": "cli_122",
+  "nombre": "Valentina Muñoz",
+  "email": "valentina.muñoz122@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2025-03-17T20:55:11"
+ },
+ {
+  "_id": "cli_123",
+  "nombre": "Valentina Torres",
+  "email": "valentina.torres123@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-08-19T22:27:20"
+ },
+ {
+  "_id": "cli_124",
+  "nombre": "Fernanda Espinoza",
+  "email": "fernanda.espinoza124@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-02-04T21:12:10"
+ },
+ {
+  "_id": "cli_125",
+  "nombre": "Antonella Araya",
+  "email": "antonella.araya125@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2023-11-12T22:05:03"
+ },
+ {
+  "_id": "cli_126",
+  "nombre": "Amanda Muñoz",
+  "email": "amanda.muñoz126@correo-ejemplo.com",
+  "region": "biobío",
+  "fecha_registro": "2023-12-01T20:50:46"
+ },
+ {
+  "_id": "cli_127",
+  "nombre": "Amanda Martínez",
+  "email": "amanda.martinez127@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-05-23T17:31:48"
+ },
+ {
+  "_id": "cli_128",
+  "nombre": "Felipe Martínez",
+  "email": "felipe.martinez128@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-08-27T11:51:26"
+ },
+ {
+  "_id": "cli_129",
+  "nombre": "Felipe Sepúlveda",
+  "email": "felipe.sepulveda129@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-12-12T11:35:35"
+ },
+ {
+  "_id": "cli_130",
+  "nombre": "Javiera Rodríguez",
+  "email": "javiera.rodriguez130@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-11-02T15:39:37"
+ },
+ {
+  "_id": "cli_131",
+  "nombre": "Benjamín Contreras",
+  "email": "benjamin.contreras131@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-07-05T20:28:19"
+ },
+ {
+  "_id": "cli_132",
+  "nombre": "Valentina González",
+  "email": "valentina.gonzalez132@correo-ejemplo.com",
+  "region": "Araucanía",
+  "fecha_registro": "2024-03-10T16:47:42"
+ },
+ {
+  "_id": "cli_133",
+  "nombre": "Felipe Araya",
+  "email": "felipe.araya133@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-07-18T20:37:30"
+ },
+ {
+  "_id": "cli_134",
+  "nombre": "Amanda Rodríguez",
+  "email": "amanda.rodriguez134@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-04-21T10:48:01"
+ },
+ {
+  "_id": "cli_135",
+  "nombre": "Nicolás Hernández",
+  "email": "nicolas.hernandez135@correo-ejemplo.com",
+  "region": "biobío",
+  "fecha_registro": "2024-11-25T13:24:00"
+ },
+ {
+  "_id": "cli_136",
+  "nombre": "Sebastián Flores",
+  "email": "sebastian.flores136@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2025-01-04T12:23:25"
+ },
+ {
+  "_id": "cli_137",
+  "nombre": "Isidora Martínez",
+  "email": "isidora.martinez137@correo-ejemplo.com",
+  "region": "Araucanía",
+  "fecha_registro": "2023-09-11T08:25:39"
+ },
+ {
+  "_id": "cli_138",
+  "nombre": "Martina Contreras",
+  "email": "martina.contreras138@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-08-02T19:35:16"
+ },
+ {
+  "_id": "cli_139",
+  "nombre": "Antonella Soto",
+  "email": "antonella.soto139@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2023-02-09T18:55:41"
+ },
+ {
+  "_id": "cli_140",
+  "nombre": "Catalina Hernández",
+  "email": "catalina.hernandez140@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-10-03T17:00:33"
+ },
+ {
+  "_id": "cli_141",
+  "nombre": "Amanda Valenzuela",
+  "email": "amanda.valenzuela141@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-01-17T09:22:33"
+ },
+ {
+  "_id": "cli_142",
+  "nombre": "Joaquín Torres",
+  "email": "joaquin.torres142@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-11-08T18:41:44"
+ },
+ {
+  "_id": "cli_143",
+  "nombre": "Constanza González",
+  "email": "constanza.gonzalez143@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-05-03T14:03:38"
+ },
+ {
+  "_id": "cli_144",
+  "nombre": "Sofía Hernández",
+  "email": "sofia.hernandez144@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2023-01-03T19:05:01"
+ },
+ {
+  "_id": "cli_145",
+  "nombre": "Matías Rojas",
+  "email": "matias.rojas145@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-03-08T12:17:13"
+ },
+ {
+  "_id": "cli_146",
+  "nombre": "Josefa Morales",
+  "email": "josefa.morales146@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2025-05-12T19:20:24"
+ },
+ {
+  "_id": "cli_147",
+  "nombre": "Josefa Díaz",
+  "email": "josefa.diaz147@correo-ejemplo.com",
+  "region": " Araucanía",
+  "fecha_registro": "2024-03-20T14:36:56"
+ },
+ {
+  "_id": "cli_148",
+  "nombre": "Camila López",
+  "email": "camila.lopez148@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-04-20T17:58:59"
+ },
+ {
+  "_id": "cli_149",
+  "nombre": "Felipe Rodríguez",
+  "email": "felipe.rodriguez149@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2025-05-23T09:44:50"
+ },
+ {
+  "_id": "cli_150",
+  "nombre": "Antonella Valenzuela",
+  "email": "antonella.valenzuela150@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2025-01-14T20:28:04"
+ },
+ {
+  "_id": "cli_151",
+  "nombre": "Josefa Soto",
+  "email": "josefa.soto151@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2023-06-11T09:14:17"
+ },
+ {
+  "_id": "cli_152",
+  "nombre": "Sofía Silva",
+  "email": "sofia.silva152@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2024-09-20T13:08:02"
+ },
+ {
+  "_id": "cli_153",
+  "nombre": "Martina Flores",
+  "email": "martina.flores153@correo-ejemplo.com",
+  "region": "Metropolitana ",
+  "fecha_registro": "2024-06-15T18:26:21"
+ },
+ {
+  "_id": "cli_154",
+  "nombre": "Catalina Fuentes",
+  "email": "catalina.fuentes154@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2025-01-18T10:23:16"
+ },
+ {
+  "_id": "cli_155",
+  "nombre": "Agustín Espinoza",
+  "email": "agustin.espinoza155@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2024-01-07T08:38:23"
+ },
+ {
+  "_id": "cli_156",
+  "nombre": "Vicente López",
+  "email": "vicente.lopez156@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-04-14T21:46:00"
+ },
+ {
+  "_id": "cli_157",
+  "nombre": "Javiera Hernández",
+  "email": "javiera.hernandez157@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2025-04-22T21:47:35"
+ },
+ {
+  "_id": "cli_158",
+  "nombre": "Fernanda Fuentes",
+  "email": "fernanda.fuentes158@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-11-23T12:48:13"
+ },
+ {
+  "_id": "cli_159",
+  "nombre": "Camila Muñoz",
+  "email": "camila.muñoz159@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-04-19T14:47:24"
+ },
+ {
+  "_id": "cli_160",
+  "nombre": "Sofía Martínez",
+  "email": "sofia.martinez160@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2023-12-04T20:27:39"
+ },
+ {
+  "_id": "cli_161",
+  "nombre": "Amanda Torres",
+  "email": "amanda.torres161@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-05-06T16:42:37"
+ },
+ {
+  "_id": "cli_162",
+  "nombre": "Javiera Sepúlveda",
+  "email": "javiera.sepulveda162@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2024-02-12T10:28:09"
+ },
+ {
+  "_id": "cli_163",
+  "nombre": "Florencia Hernández",
+  "email": "florencia.hernandez163@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2025-04-27T09:41:57"
+ },
+ {
+  "_id": "cli_164",
+  "nombre": "Nicolás González",
+  "email": "nicolas.gonzalez164@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2024-02-28T16:26:51"
+ },
+ {
+  "_id": "cli_165",
+  "nombre": "Florencia Soto",
+  "email": "florencia.soto165@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2025-03-25T21:46:14"
+ },
+ {
+  "_id": "cli_166",
+  "nombre": "Constanza Rodríguez",
+  "email": "constanza.rodriguez166@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2023-05-14T11:55:38"
+ },
+ {
+  "_id": "cli_167",
+  "nombre": "Lucas Valenzuela",
+  "email": "lucas.valenzuela167@correo-ejemplo.com",
+  "region": "metropolitana",
+  "fecha_registro": "2024-08-10T11:42:40"
+ },
+ {
+  "_id": "cli_168",
+  "nombre": "Nicolás Martínez",
+  "email": "nicolas.martinez168@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2023-05-28T16:47:07"
+ },
+ {
+  "_id": "cli_169",
+  "nombre": "Catalina Araya",
+  "email": "catalina.araya169@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-10-26T13:12:36"
+ },
+ {
+  "_id": "cli_170",
+  "nombre": "Lucas Fuentes",
+  "email": "lucas.fuentes170@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-01-15T12:18:31"
+ },
+ {
+  "_id": "cli_171",
+  "nombre": "Sebastián Torres",
+  "email": "sebastian.torres171@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-05-03T21:53:47"
+ },
+ {
+  "_id": "cli_172",
+  "nombre": "Antonella Silva",
+  "email": "antonella.silva172@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-12-07T16:27:22"
+ },
+ {
+  "_id": "cli_173",
+  "nombre": "Sofía Sepúlveda",
+  "email": "sofia.sepulveda173@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-01-22T13:28:49"
+ },
+ {
+  "_id": "cli_174",
+  "nombre": "Javiera López",
+  "email": "javiera.lopez174@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-01-17T14:07:56"
+ },
+ {
+  "_id": "cli_175",
+  "nombre": "Tomás Torres",
+  "email": "tomas.torres175@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2024-10-06T09:57:04"
+ },
+ {
+  "_id": "cli_176",
+  "nombre": "Sofía Fuentes",
+  "email": "sofia.fuentes176@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2025-01-07T20:24:43"
+ },
+ {
+  "_id": "cli_177",
+  "nombre": "Fernanda López",
+  "email": "fernanda.lopez177@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2025-03-09T13:38:41"
+ },
+ {
+  "_id": "cli_178",
+  "nombre": "Vicente Martínez",
+  "email": "vicente.martinez178@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-12-20T22:13:11"
+ },
+ {
+  "_id": "cli_179",
+  "nombre": "Josefa López",
+  "email": "josefa.lopez179@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-02-01T12:29:26"
+ },
+ {
+  "_id": "cli_180",
+  "nombre": "Vicente Pérez",
+  "email": "vicente.perez180@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-09-15T15:47:58"
+ },
+ {
+  "_id": "cli_181",
+  "nombre": "Constanza Muñoz",
+  "email": "constanza.muñoz181@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2023-08-11T14:11:26"
+ },
+ {
+  "_id": "cli_182",
+  "nombre": "Florencia Pérez",
+  "email": "florencia.perez182@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-01-13T11:41:54"
+ },
+ {
+  "_id": "cli_183",
+  "nombre": "Vicente Espinoza",
+  "email": "vicente.espinoza183@correo-ejemplo.com",
+  "region": "Los Lagos",
+  "fecha_registro": "2025-05-21T14:29:47"
+ },
+ {
+  "_id": "cli_184",
+  "nombre": "Diego Espinoza",
+  "email": "diego.espinoza184@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2023-10-08T08:28:17"
+ },
+ {
+  "_id": "cli_185",
+  "nombre": "Isidora Espinoza",
+  "email": "isidora.espinoza185@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2025-03-13T09:24:40"
+ },
+ {
+  "_id": "cli_186",
+  "nombre": "Valentina Sepúlveda",
+  "email": "valentina.sepulveda186@correo-ejemplo.com",
+  "region": "VALPARAÍSO",
+  "fecha_registro": "2023-08-07T13:21:40"
+ },
+ {
+  "_id": "cli_187",
+  "nombre": "Lucas Rodríguez",
+  "email": "lucas.rodriguez187@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-11-22T14:17:16"
+ },
+ {
+  "_id": "cli_188",
+  "nombre": "Antonella Martínez",
+  "email": "antonella.martinez188@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2025-04-12T10:11:47"
+ },
+ {
+  "_id": "cli_189",
+  "nombre": "Vicente Rojas",
+  "email": "vicente.rojas189@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-09-23T09:18:05"
+ },
+ {
+  "_id": "cli_190",
+  "nombre": "Benjamín Torres",
+  "email": "benjamin.torres190@correo-ejemplo.com",
+  "region": "Coquimbo",
+  "fecha_registro": "2024-02-11T17:46:37"
+ },
+ {
+  "_id": "cli_191",
+  "nombre": "Camila Torres",
+  "email": "camila.torres191@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2023-07-03T15:06:06"
+ },
+ {
+  "_id": "cli_192",
+  "nombre": "Diego González",
+  "email": "diego.gonzalez192@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2023-03-09T22:07:22"
+ },
+ {
+  "_id": "cli_193",
+  "nombre": "Joaquín Silva",
+  "email": "joaquin.silva193@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2025-05-24T09:37:34"
+ },
+ {
+  "_id": "cli_194",
+  "nombre": "Constanza López",
+  "email": "constanza.lopez194@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2025-02-22T22:02:12"
+ },
+ {
+  "_id": "cli_195",
+  "nombre": "Antonella López",
+  "email": "antonella.lopez195@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2024-09-22T16:23:15"
+ },
+ {
+  "_id": "cli_196",
+  "nombre": "Lucas Espinoza",
+  "email": "lucas.espinoza196@correo-ejemplo.com",
+  "region": "Biobío",
+  "fecha_registro": "2023-08-14T21:39:01"
+ },
+ {
+  "_id": "cli_197",
+  "nombre": "Tomás Rodríguez",
+  "email": "tomas.rodriguez197@correo-ejemplo.com",
+  "region": "Valparaíso",
+  "fecha_registro": "2024-05-12T14:27:02"
+ },
+ {
+  "_id": "cli_198",
+  "nombre": "Camila Morales",
+  "email": "camila.morales198@correo-ejemplo.com",
+  "region": "Metropolitana",
+  "fecha_registro": "2023-10-18T10:11:04"
+ },
+ {
+  "_id": "cli_199",
+  "nombre": "Valentina Flores",
+  "email": "valentina.flores199@correo-ejemplo.com",
+  "region": " Metropolitana",
+  "fecha_registro": "2025-06-19T16:42:56"
+ },
+ {
+  "_id": "cli_200",
+  "nombre": "Camila Hernández",
+  "email": "camila.hernandez200@correo-ejemplo.com",
+  "region": "Maule",
+  "fecha_registro": "2023-02-09T19:26:48"
+ }
+]
